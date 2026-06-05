@@ -31,6 +31,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .envdata/
-data/
+data/images
 .venv/
 notebooks/Old/
