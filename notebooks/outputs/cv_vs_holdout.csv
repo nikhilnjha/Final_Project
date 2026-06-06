@@ -1,0 +1,7 @@
+Model,CV,Holdout,drop
+HistGB,0.6629,0.5572,0.106
+LightGBM,0.7108,0.6576,0.053
+LogReg,0.5018,,
+RandomForest,0.5963,,
+Voting(top),,0.6676,
+XGBoost,0.7116,0.6415,0.07

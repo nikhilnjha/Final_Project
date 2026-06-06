@@ -1,0 +1,9 @@
+Stage,Approach,Outcome
+Models tested,5-model fast lineup,LightGBM/XGBoost tied at top (CV F1 ~0.71); HistGB middle; LogReg weak baseline
+Handling imbalance,Majority undersampling (ratio 2.0) + class weights,Lifted macro-F1 on rare teams; CV-holdout gap is the expected honest cost
+Counting v1,Connected components on team grid,"96% within-±1 on 1-3 players, but caps at ~5 (same-team merge)"
+Counting v2,Green-mask + contour detector,FAILED on tight broadcast crops with crowd backgrounds; abandoned
+Counting v3,HistGB regressor on whole-image features,57% within-±1 on 4-7 players; better tail handling
+Counting v4,Hybrid routed on GRID count,"FAILED - grid reports low on crowds, switch never fires when needed"
+Counting v5 (final),Hybrid routed on REGRESSOR signal,Best MAE 0.67; combines grid's precision (low counts) with regressor's reach (high counts)
+Label quality,Manual audit of num_players=0 cases,Found systematic mislabels in zeros; dropped 157 unreliable rows
